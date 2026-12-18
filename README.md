@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.13** — 2026-12-18
+  - The About page now explains how to quit the app: click the tray icon, press Quit, then press it again to confirm.
+
 **v1.0.12** — 2026-12-17
   - If KVRNL removes access for a PC or account, the app now shows a clear notice and uninstalls itself cleanly. Your graphics driver and your own files are never touched.
 
@@ -87,14 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - New in Settings: Share usage stats. When it's on, the app tells KVRNL about your PC's basics (Windows version, language, region, time zone, screen, processor, memory, graphics card and driver) and how the app is doing (checks, installs, settings and errors). It's linked to your KVRNL account, never includes your files or anything you type, and you can turn it off at any time.
   - This helps us spot and fix problems faster, especially driver installs that fail on certain setups.
   - The regular key check now also includes which version of the app you're running, so we can tell when everyone has the latest fixes.
-
-**v1.0.8** — 2026-09-25
-  - A brand-new activation screen that walks you through getting your free key step by step, with buttons that open the right page on kvrnl.io. Easy to follow even if you downloaded the app from somewhere else.
-  - A Paste button for your key. Extra spaces or line breaks picked up while copying are cleaned up automatically.
-  - Clearer messages when a key can't be accepted, each with a button that takes you straight to the fix.
-  - A temporary problem on KVRNL's side no longer asks you to re-enter your key, and no longer interrupts the app while it's running.
-  - The app now stays fully locked until your key is activated.
-  - Fixed a brand-new install showing a "key isn't valid" message before anything was typed.
 
 Full history → **[kvrnl.io/changelog/easy-nvidia-updater](https://kvrnl.io/changelog/easy-nvidia-updater/)**
 
