@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.12** — 2026-12-17
+  - If KVRNL removes access for a PC or account, the app now shows a clear notice and uninstalls itself cleanly. Your graphics driver and your own files are never touched.
+
 **v1.0.11** — 2026-12-17
   - Moved to KVRNL's own servers for license checks, bug reports and usage stats, for faster and more reliable connections.
   - A key released from your account is now picked up by the app's regular check.
@@ -92,12 +95,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - A temporary problem on KVRNL's side no longer asks you to re-enter your key, and no longer interrupts the app while it's running.
   - The app now stays fully locked until your key is activated.
   - Fixed a brand-new install showing a "key isn't valid" message before anything was typed.
-
-**v1.0.7** — 2026-09-25
-  - Pin the tray panel anywhere: grab it by the top and drag it wherever you like, and it pins itself there. You can also press the pin button in its corner.
-  - A pinned panel stays open and stays exactly where you put it, even after restarts and updates, until you unpin it.
-  - Unpin with the same button and it goes back to being a normal pop-up above the tray icon.
-  - Right-clicking the tray icon now opens the same panel as left-clicking, instead of a separate menu. Double-click still opens the full app.
 
 Full history → **[kvrnl.io/changelog/easy-nvidia-updater](https://kvrnl.io/changelog/easy-nvidia-updater/)**
 
