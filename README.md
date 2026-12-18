@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.11** — 2026-12-17
+  - Moved to KVRNL's own servers for license checks, bug reports and usage stats, for faster and more reliable connections.
+  - A key released from your account is now picked up by the app's regular check.
+
 **v1.0.10** — 2026-10-25
   - Bug reports now go straight to the KVRNL team by email, and the app tells you clearly whether yours was sent.
   - After a report is sent, the form clears so it's ready for the next one.
@@ -94,14 +98,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - A pinned panel stays open and stays exactly where you put it, even after restarts and updates, until you unpin it.
   - Unpin with the same button and it goes back to being a normal pop-up above the tray icon.
   - Right-clicking the tray icon now opens the same panel as left-clicking, instead of a separate menu. Double-click still opens the full app.
-
-**v1.0.6** — 2026-09-25
-  - New tray popup: click the tray icon for a mini control center that opens right above it, instead of the full window.
-  - At a glance it shows whether your driver is up to date, your GPU, the installed and latest versions, and when it last checked, with one button to check or install.
-  - Two quick switches right in the popup: Auto-install and Studio drivers.
-  - Open app and Settings buttons take you straight to the full window, on the right tab. Double-clicking the tray icon still opens the full app.
-  - The popup closes when you click anywhere else, and shows download progress live while a driver installs.
-  - The app now shows 'Checking with NVIDIA…' while a check is running, and pressing Check now during a check waits for that same check instead of doing nothing.
 
 Full history → **[kvrnl.io/changelog/easy-nvidia-updater](https://kvrnl.io/changelog/easy-nvidia-updater/)**
 
