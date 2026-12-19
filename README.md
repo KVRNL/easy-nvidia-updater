@@ -71,6 +71,12 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.14** — 2026-12-18
+  - A fresh look that matches every other KVRNL app. Your settings stay exactly as they were.
+  - The About page now shows what's new, your account, and quick links in one place.
+  - Reporting a problem is one simple form. You choose whether to include a screenshot and technical details.
+  - If part of the window ever fails to open, a simple version opens instead, so the app keeps working and keeps itself up to date.
+
 **v1.0.13** — 2026-12-18
   - The About page now explains how to quit the app: click the tray icon, press Quit, then press it again to confirm.
 
@@ -85,11 +91,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Bug reports now go straight to the KVRNL team by email, and the app tells you clearly whether yours was sent.
   - After a report is sent, the form clears so it's ready for the next one.
   - If a report can't go out, you now get a plain message saying why.
-
-**v1.0.9** — 2026-09-26
-  - New in Settings: Share usage stats. When it's on, the app tells KVRNL about your PC's basics (Windows version, language, region, time zone, screen, processor, memory, graphics card and driver) and how the app is doing (checks, installs, settings and errors). It's linked to your KVRNL account, never includes your files or anything you type, and you can turn it off at any time.
-  - This helps us spot and fix problems faster, especially driver installs that fail on certain setups.
-  - The regular key check now also includes which version of the app you're running, so we can tell when everyone has the latest fixes.
 
 Full history → **[kvrnl.io/changelog/easy-nvidia-updater](https://kvrnl.io/changelog/easy-nvidia-updater/)**
 
